@@ -1,6 +1,6 @@
 # Laboratório SIEM com Wazuh: detecção de força bruta SSH
 
-Laboratório caseiro de **blue team / SOC**: montei um SIEM com o Wazuh, monitorei um servidor Linux, ataquei esse servidor com **força bruta SSH automatizada (Hydra)** a partir de uma VM atacante e criei uma **regra de detecção própria**, mapeada no MITRE ATT&CK (T1110).
+Laboratório caseiro de **blue team / SOC**: Montei um SIEM com o Wazuh usando uma VM Ubuntu como servidor, subi outra VM Linux como alvo (com o agente do Wazuh instalado) e, a partir de uma terceira VM atacante, ataquei ela com força bruta SSH automatizada (Hydra). Criei uma regra de detecção própria, mapeada no MITRE ATT&CK (T1110).
 
 > **Aviso:** ambiente 100% isolado (rede host-only do VirtualBox), criado para estudo. Nenhum sistema de terceiros foi atacado. As senhas da wordlist são exemplos públicos e nenhuma credencial real aparece nos prints.
 
@@ -8,7 +8,7 @@ Laboratório caseiro de **blue team / SOC**: montei um SIEM com o Wazuh, monitor
 
 | | |
 |---|---|
-| **Problema** | Uma falha de login isolada é ruído. Dezenas de falhas seguidas do mesmo IP são um ataque. |
+| **Situação** | Uma falha de login isolada é ruído. Dezenas de falhas seguidas do mesmo IP são um ataque. |
 | **O que fiz** | SIEM Wazuh 4.14.11 + agente num endpoint Ubuntu + script Bash que dispara o Hydra contra o SSH + regra de correlação própria. |
 | **Resultado** | 28 tentativas de senha em menos de 1 minuto viraram alertas de **nível 10** da regra **100100**, com IP de origem, máquina afetada e técnica **MITRE T1110 – Brute Force**. |
 | **Competências** | Instalação e operação de SIEM, coleta de logs com agente, análise de logs de autenticação, escrita de regras de detecção, automação com Bash, troubleshooting de serviços Linux, redes virtuais. |
