@@ -1,0 +1,12 @@
+<!-- Regra local do lab: força bruta SSH -->
+<!-- Arquivo no servidor: /var/ossec/etc/rules/local_rules.xml -->
+<group name="local,sshd,brute_force,">
+  <rule id="100100" level="10" frequency="5" timeframe="120">
+    <if_matched_sid>5710</if_matched_sid>
+    <same_srcip />
+    <description>Forca bruta SSH: 5 falhas de login do mesmo IP em 2 minutos</description>
+    <mitre>
+      <id>T1110</id>
+    </mitre>
+  </rule>
+</group>
