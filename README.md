@@ -126,4 +126,4 @@ wazuh-siem-lab/
 
 ---
 
-**Autora:** Sarah · [LinkedIn](https://www.linkedin.com/in/SEU-PERFIL)
+**Autora:** Sarah · [LinkedIn](https://www.linkedin.com/in/sarahdiasv/)
