@@ -93,7 +93,7 @@ O script faz duas coisas: cria a wordlist `senhas.txt` com 28 senhas comuns (usa
 ```bash
 hydra -l "$USUARIO" -P senhas.txt ssh://"$ALVO" -t 4 -V
 ```
-- `-l hacker` → um único usuário a testar.
+- `-l hacker` → testa o nome que está na variável usuário.
 - `-P senhas.txt` → arquivo com as senhas a testar.
 - `ssh://192.168.56.103` → serviço e alvo do ataque.
 - `-t 4` → 4 tentativas em paralelo.
