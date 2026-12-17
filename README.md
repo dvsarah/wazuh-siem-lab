@@ -117,7 +117,7 @@ Wazuh 4.14.11 · Ubuntu Server 24.04 LTS · VirtualBox · OpenSSH · Hydra 9.5 �
 
 ```
 wazuh-siem-lab/
-├── README.md          ← esta página
+├── README.md          ← explicação do projeto 
 ├── COMANDOS.md        ← todos os comandos, explicados
 ├── local_rules.xml    ← a regra 100100
 ├── brute.sh           ← script do ataque com Hydra
